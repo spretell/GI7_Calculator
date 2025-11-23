@@ -15,6 +15,13 @@ body {
   background-attachment: fixed;
 }
 
+.content {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
 /* - - - bg video - - - */
 .bg-video {
   position: fixed;
