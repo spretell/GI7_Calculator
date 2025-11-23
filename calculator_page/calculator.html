@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator ˙⋆✮ Do Some Math</title>
+  <!-- font link 1 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <!-- font link 2 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+  <!-- css link -->
+  <link rel="stylesheet" href="calculator.css">
+</head>
+
+<body class="calculator-page-active">
+  <!-- header -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="nav-title">GI ᯓ★ Calculator</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="calculator.html" class="active">Do Some Math</a></li>
+        <li><a href="history.html">Calculator Ancestors</a></li>
+      </ul>
+    </nav>
+  </header>
+    
+  <!-- background video -->
+  <video class="bg-video" autoplay muted loop playsinline>
+  <source src="GI7_media/space.mp4" type="video/mp4"></video>
+
+  <!-- main page -->
+  <main class="content">
+    <section class="calculator-page">
+      <!-- intro paragraph -->
+      <h1>Space Calculator</h1>
+      <p>
+        Behold, the space calculator! Enter your numbers, do your calculations, and let the universe (...Javascript) do the work for you! If you want a surprise, click on the ✧ button...
+      </p>
+
+      <!-- calculator-->
+      <div class="calculator">
+        <!--  calc display -->
+        <div class="calculator-display">
+          <div class="calculator-previous" id="previous-operation"></div>
+          <div class="calculator-current" id="current-operation">0</div>
+        </div>
+
+        <!-- calc keyboard -->
+        <div class="calculator-buttons">
+          <!-- row 1 (m's)-->
+          <button class="btn btn-function" data-memory="mc">MC</button>
+          <button class="btn btn-function" data-memory="mr">MR</button>
+          <button class="btn btn-function" data-memory="m-">M-</button>
+          <button class="btn btn-function" data-memory="m+">M+</button>
+          <!-- row 2 -->
+          <button class="btn btn-function" data-action="clear">C</button>
+          <button class="btn btn-function" data-action="delete">DEL</button>
+          <button class="btn btn-operator" data-action="operator" data-operator="/">÷</button>
+          <button class="btn btn-operator" data-action="operator" data-operator="*">×</button>
+          <!-- row 3 -->
+          <button class="btn" data-number="7">7</button>
+          <button class="btn" data-number="8">8</button>
+          <button class="btn" data-number="9">9</button>
+          <button class="btn btn-operator" data-action="operator" data-operator="-">−</button>
+          <!-- row 4 -->
+          <button class="btn" data-number="4">4</button>
+          <button class="btn" data-number="5">5</button>
+          <button class="btn" data-number="6">6</button>
+          <button class="btn btn-operator" data-action="operator" data-operator="+">+</button>
+          <!-- row 5 -->
+          <button class="btn" data-number="1">1</button>
+          <button class="btn" data-number="2">2</button>
+          <button class="btn" data-number="3">3</button>
+          <button class="btn btn-equal" data-action="equals">=</button>
+          <!-- row 6 -->
+          <button class="btn span-2" data-number="0">0</button>
+          <button class="btn" data-action="decimal">.</button>
+          <!-- special button -->
+          <a href="https://www.nasa.gov/image-of-the-day/" target="_blank" class="btn special-btn nasa-btn">✧</a>
+        </div>
+      </div>
+
+      <!-- calc hint -->
+      <p class="calculator-hint">
+        Tip: You can also use your keyboard: numbers, + − × ÷, Enter for =, Esc for clear.
+      </p>
+
+      <!-- history card -->
+      <section class="calculator-history tilt-card">
+      <h2>Calculation History</h2>
+      <p class="history-empty-message">No calculations yet.</p>
+      <ul id="history-list"></ul>
+      <p class="history-hint">Click a previous result to recall it!</p>
+      </section>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-section footer-left">
+      <h3>Resources</h3>
+      <ul>
+        <li>
+          <a href="https://edtechmagazine.com/k12/article/2012/11/calculating-firsts-visual-history-calculators" target="_blank">The History of Calculators</a>
+        </li>
+        <li>
+          <a href="https://www.nasa.gov/image-of-the-day/" target="_blank">NASA Images</a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/watch?v=Gsc0HtG6rTc" target="_blank">Stars Mp4</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-section footer-center">
+      <p>© 2025 GI7 Calculator ✮ All rights reserved.</p>
+    </div>
+
+    <div class="footer-section footer-right">
+      <h3>Socials</h3>
+      <ul>
+        <li>
+          <a href="https://github.com/spretell/GI7_Calculator" target="_blank">My GitHub</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/stephaniepretell/" target="_blank">My LinkedIn</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+  <!-- javascript link -->
+  <script src="script.js"></script>
+</body>
+</html>
